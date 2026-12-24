@@ -3,7 +3,7 @@
 
 package:
   name: r-graphlayouts
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1ad4bfea62128656940d28ce06473c1fbcc03b3651c98e85cc99b2119a8a2724
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
